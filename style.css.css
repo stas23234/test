@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle at 10% 20%, #0a0f1e, #03050b);
+    font-family: 'Inter', sans-serif;
+    color: #f0f3fa;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Кнопки */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(95deg, #2a3aff, #6d2eff);
+    padding: 14px 32px;
+    border-radius: 60px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 20px rgba(45, 70, 255, 0.3);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(45, 70, 255, 0.5);
+    background: linear-gradient(95deg, #3e4eff, #7f42ff);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #3b4bff;
+    box-shadow: none;
+}
+
+.btn-outline:hover {
+    background: rgba(59, 75, 255, 0.15);
+}
+
+/* Навигация */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 1.9rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff, #b6c2ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.logo i {
+    color: #5f73ff;
+    margin-right: 6px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #cfd8ff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: white;
+    text-shadow: 0 0 6px #5f73ff;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px 0 40px;
+}
+
+.badge {
+    background: rgba(59, 75, 255, 0.2);
+    backdrop-filter: blur(8px);
+    padding: 6px 18px;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    display: inline-block;
+    margin-bottom: 24px;
+    border: 1px solid rgba(59, 75, 255, 0.5);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(to right, #ffffff, #9aabff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: #b9c3f0;
+    max-width: 700px;
+    margin: 24px auto;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Возможности */
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 48px;
+    background: linear-gradient(135deg, #f0f3ff, #9aaaff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+.feature-card {
+    background: rgba(12, 16, 30, 0.7);
+    backdrop-filter: blur(5px);
+    border-radius: 32px;
+    padding: 32px 24px;
+    border: 1px solid rgba(59, 75, 255, 0.3);
+    transition: all 0.25s;
+}
+
+.feature-card:hover {
+    border-color: #5f73ff;
+    transform: translateY(-6px);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #6d7eff;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #bcc3e2;
+}
+
+/* Скачивание */
+.download-zone {
+    text-align: center;
+    background: linear-gradient(150deg, #0b1022, #040718);
+    border-radius: 64px;
+    padding: 60px 30px;
+    margin: 30px 0;
+    border: 1px solid rgba(59, 75, 255, 0.4);
+}
+
+.version-badge {
+    background: #2a2f47;
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    margin: 20px 0;
+}
+
+.warning-box {
+    background: rgba(255, 100, 100, 0.15);
+    border-left: 4px solid #ff6b6b;
+    padding: 20px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 30px auto 0;
+    text-align: left;
+}
+
+/* Помощь */
+.help-section {
+    margin: 60px 0 20px;
+}
+
+.help-content {
+    background: rgba(20, 25, 55, 0.6);
+    border-radius: 48px;
+    padding: 40px 30px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+.help-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.faq-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.faq-item {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 24px;
+}
+
+.faq-item i {
+    font-size: 2rem;
+    color: #6d7eff;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Сообщество */
+.community-section {
+    background: linear-gradient(125deg, #0c1125, #070b17);
+    border-radius: 48px;
+    padding: 40px 30px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.community-section i.fa-discord {
+    font-size: 3rem;
+    color: #7289da;
+}
+
+.community-section h3 {
+    font-size: 1.8rem;
+    margin: 12px 0;
+}
+
+/* Футер */
+footer {
+    border-top: 1px solid rgba(72, 85, 180, 0.3);
+    padding: 40px 0 30px;
+    text-align: center;
+    color: #8f9bb5;
+}
+
+.social-icons a {
+    color: #b0bbf0;
+    margin: 0 12px;
+    font-size: 1.4rem;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+.social-icons a:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Адаптив */
+@media (max-width: 800px) {
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+    .navbar {
+        flex-direction: column;
+    }
+    .btn {
+        padding: 10px 22px;
+    }
+}
